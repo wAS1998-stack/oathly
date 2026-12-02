@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T19:04:59+00:00",
+ "generatedAt": "2026-12-02T02:16:29+00:00",
  "federal": {
   "president": {
    "name": "Donald Trump",
@@ -2818,8 +2818,8 @@
    },
    "senators": [
     {
-     "name": "Alan Armstrong",
-     "short": "Armstrong",
+     "name": "Kevin Hern",
+     "short": "Hern",
      "party": "Republican"
     },
     {
@@ -2831,7 +2831,7 @@
    "representatives": [
     {
      "name": "Kevin Hern",
-     "short": "Hern",
+     "short": "Tedford",
      "party": "Republican",
      "district": 1
     },
@@ -4054,6 +4054,7 @@
   }
  ],
  "warnings": [
-  "governors not refreshed (kept last known value): AK, AR"
+  "Wikidata governors query failed: HTTP Error 502: Bad Gateway",
+  "governors not refreshed (kept last known value): AL, AK, AZ, AR, CA, CO, CT, DE, FL, GA, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY, PR, GU, VI, AS, MP"
  ]
 }
