@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T15:36:27+00:00",
+ "generatedAt": "2026-12-07T19:10:40+00:00",
  "federal": {
   "president": {
    "name": "Donald Trump",
@@ -97,8 +97,8 @@
    "capital": "Juneau",
    "capitalAlt": [],
    "governor": {
-    "name": "Mike J. Dunleavy",
-    "short": "Dunleavy"
+    "name": "Jonathan Kreiss-Tomkins",
+    "short": "Kreiss-Tomkins"
    },
    "senators": [
     {
@@ -2374,7 +2374,7 @@
    "capitalAlt": [],
    "governor": {
     "name": "Kathy Hochul",
-    "short": "Hochul"
+    "short": "Courtney"
    },
    "senators": [
     {
@@ -4054,6 +4054,6 @@
   }
  ],
  "warnings": [
-  "governors not refreshed (kept last known value): AK, AR"
+  "governors not refreshed (kept last known value): AR"
  ]
 }
