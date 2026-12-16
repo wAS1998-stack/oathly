@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T19:10:40+00:00",
+ "generatedAt": "2026-12-16T02:16:19+00:00",
  "federal": {
   "president": {
    "name": "Donald Trump",
@@ -2702,9 +2702,9 @@
    },
    "senators": [
     {
-     "name": "Jon Husted",
-     "short": "Husted",
-     "party": "Republican"
+     "name": "Sherrod Brown",
+     "short": "Brown",
+     "party": "Democrat"
     },
     {
      "name": "Bernie Moreno",
